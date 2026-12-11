@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Javid Hasanli | Projects</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header></header>
+  <main class="container">
+    <h1>My <span class="hl">projects</span></h1>
+    <p class="lead">SITE 1101 team projects with Team 65 — Shukur Ismayilov, Javid Hasanli and Aykhan Nabizade. Click any photo to enlarge.</p>
+
+    <article class="project" id="project1">
+      <p class="meta">Project 1 · Team · Hardware</p>
+      <h2>How does hardware work? — Logic gates from transistors</h2>
+      <p>In three one-hour Makerspace visits we built logic gates on a breadboard using transistors,
+        resistors and LEDs. The first visit went into the NOT gate — getting one transistor to invert the
+        input and drive the LED. On the second and third visits we built AND and OR gates, and in the end
+        we worked with Team 67 on the XOR gate, which was the hardest because it combines several gates.
+        The main lesson: always put a resistor in front of the LED and never rewire while the power is on.</p>
+      <p><span class="tag">NOT</span><span class="tag">AND</span><span class="tag">OR</span><span class="tag">XOR</span><span class="tag">Transistors</span></p>
+      <div class="gallery">
+        <figure><img src="assets/img/p1-not.jpg" alt="NOT gate on breadboard"><figcaption>NOT gate – first lab visit</figcaption></figure>
+        <figure><img src="assets/img/p1-and.jpg" alt="AND gate"><figcaption>AND gate – second visit</figcaption></figure>
+        <figure><img src="assets/img/p1-or.jpg" alt="OR gate"><figcaption>OR gate – third visit</figcaption></figure>
+        <figure><img src="assets/img/p1-xor.jpg" alt="XOR gate with Team 67"><figcaption>XOR gate together with Team 67</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="project" id="project2">
+      <p class="meta">Project 2 · Team · Hour of Code / Hour of AI</p>
+      <h2>Hour of Code — "Bug Arena"</h2>
+      <p>We ran an Hour of Code session for school students. We started by introducing ADA University and
+        ourselves, then talked about why learning about computers matters and what Artificial Intelligence
+        actually means — "the ability of a computer or robot to think and act like a human". After that the
+        students opened Microsoft MakeCode and built their own "Bug Arena" game while we walked between the
+        desks helping them. At the end everyone got a certificate.</p>
+      <p><span class="tag">MakeCode</span><span class="tag">Teaching</span><span class="tag">AI basics</span></p>
+      <div class="gallery">
+        <figure><img src="assets/img/p2-intro.jpg" alt="Bug Arena intro slide"><figcaption>Opening the session</figcaption></figure>
+        <figure><img src="assets/img/p2-ai.jpg" alt="Explaining AI"><figcaption>"What is Artificial Intelligence?"</figcaption></figure>
+        <figure><img src="assets/img/p2-kids.jpg" alt="Students coding"><figcaption>Students coding in MakeCode</figcaption></figure>
+        <figure><img src="assets/img/p2-class.jpg" alt="Classroom"><figcaption>Helping at the computers</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="project" id="project3">
+      <p class="meta">Project 3 · Team · Robotics</p>
+      <h2>Robotics — EV3 line follower</h2>
+      <p>We programmed a LEGO Mindstorms EV3 robot in MakeCode so it follows a black tape track on the floor.
+        The logic is a simple loop: if color sensor 3 sees black, the left motor runs faster and the robot
+        steers one way; otherwise the right side speeds up and it steers back. Tuning the two speeds
+        (50 / 10) was what made it stay on the line around the corners.</p>
+      <pre>forever(function () {
+    if (sensors.color3.color() == ColorSensorColor.Black) {
+        motors.largeBC.tank(50, 10)
+    } else {
+        motors.largeBC.tank(10, 50)
+    }
+})</pre>
+      <div class="gallery">
+        <figure><img src="assets/img/p3-robot.jpg" alt="EV3 robot on track"><figcaption>Program and robot on the track</figcaption></figure>
+        <figure><img src="assets/img/p3-track.jpg" alt="Robot turning"><figcaption>Taking a corner</figcaption></figure>
+        <figure><img src="assets/img/p3-team.jpg" alt="Team 65"><figcaption>Team 65</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="project" id="project4">
+      <p class="meta">Project 4 · Individual · Web</p>
+      <h2>This portfolio website</h2>
+      <p>A static site written in plain HTML, CSS and JavaScript, version-controlled with git and hosted on
+        GitHub Pages. It includes a small canvas game, <a href="game.html">Circuit Run</a>, where you explore my resume by playing.</p>
+    </article>
+  </main>
+  <footer></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
