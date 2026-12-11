@@ -212,6 +212,27 @@ git add . && git commit -m "Update AI chat export" && git push
 
 ---
 
+### 👤 Javid
+> ın home pageö just change fırst year to second year student
+
+### 🤖 AI
+"First-year" appeared in two places: the Home page and the first card of the basketball game. This command changes both to "second-year":
+```bash
+cd ~/Downloads/site
+sed -i '' 's/First-year student/Second-year student/' index.html && sed -i '' 's/first-year student/second-year student/' js/game.js
+git add . && git commit -m "Update to second-year student" && git push
+```
+
+---
+
+### 👤 Javid
+> send me lınks agaın and also md fıle
+
+### 🤖 AI
+Sent the website link, the repository link and this updated file.
+
+---
+
 ## Commit history
 1. Initial project structure, README and images from team videos
 2. Add shared styles, navbar/footer script and home page
@@ -226,3 +247,5 @@ git add . && git commit -m "Update AI chat export" && git push
 11. Add AI chat export / Update AI chat export
 12. Add profile photo
 13. Rename profile photo and ignore .DS_Store files
+14. Update AI chat export
+15. Update to second-year student
