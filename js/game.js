@@ -11,13 +11,13 @@ const FACTS = [
 ];
 
 const cv = document.getElementById("court"), ctx = cv.getContext("2d");
-const W = cv.width, H = cv.height, FLOOR = H - 40, G = 0.35, R = 16;
+const W = cv.width, H = cv.height, FLOOR = H - 40, G = 0.35, R = 14;
 const START = { x: 120, y: FLOOR - R - 60 };
 const $ = id => document.getElementById(id);
 let ball, hoop, score, shots, aiming, drag, scoredThisShot;
 
 function placeHoop() {
-  hoop = { x: 520 + Math.random() * 180, y: 150 + Math.random() * 140, w: 64 };
+  hoop = { x: 520 + Math.random() * 180, y: 150 + Math.random() * 140, w: 84 };
 }
 function resetBall() {
   ball = { x: START.x, y: START.y, vx: 0, vy: 0, flying: false, prevY: START.y };
