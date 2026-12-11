@@ -62,3 +62,15 @@ The website should be in black-yellow colors. In the game, every time a basket i
 Tested in a headless browser: no console errors. Automated test placed the hoop in 20 random positions and found a scoring shot for all 20; the 8 resume cards appeared. Made the hoop slightly wider so baskets are reachable — commit *Tune hoop width and ball size…*. Replaced the NOT-gate photo (first frame was the video intro) and fixed spacing — commit *Fix NOT-gate photo and spacing on project cards*.
 
 Final: 8 commits on `main`. To publish: push to GitHub, then Settings → Pages → Deploy from branch `main` / root. Replace `assets/img/avatar.svg` with a real profile photo.
+
+## 👤 User
+Run the site in the browser so I can see it.
+
+## 🤖 AI
+Guarded `localStorage` access with try/catch so the navbar/footer still load in restricted browsers (commit *Guard localStorage access for restricted browsers*), then published a private preview of all pages and images.
+
+## 👤 User
+Should I change my profile photo on my GitHub account? School number is 191, other information is correct. Where should I push?
+
+## 🤖 AI
+Updated the About page: "School No. 191 — Baku" (commit *Add school name (School No. 191) to About page*). The GitHub account photo is not required; the photo that matters is the one on the website (`assets/img/avatar.svg`). Push to `https://github.com/cavidhesenli106-sudo/SITE_Javid_Hasanli_Project_4_.git` on branch `main`, then enable GitHub Pages.
