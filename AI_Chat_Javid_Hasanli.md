@@ -233,6 +233,29 @@ Sent the website link, the repository link and this updated file.
 
 ---
 
+### 👤 Javid
+> change fırst year to second year student ın all pages
+
+### 🤖 AI
+Searched all pages. "First-year" was on the Home page and in the game; the About page and the game also said ADA University "2026 – present" and school graduation "2026", which only fit a first-year student. Changed everything to second year (ADA 2025 – present, School No. 191 graduation 2025):
+```bash
+cd ~/Downloads/site
+sed -i '' 's/First-year student/Second-year student/' index.html && sed -i '' 's/first-year student/second-year student/; s/ADA University (2026 – present)/ADA University (2025 – present)/' js/game.js && sed -i '' 's/>2026 – present · School/>2025 – present · School/; s|<p class="lead">2026</p>|<p class="lead">2025</p>|' about.html
+git add . && git commit -m "Update to second-year student on all pages" && git push
+```
+
+---
+
+### 👤 Javid
+> son olaraq lınklerı gonder hemcının md faylını
+
+*Translation:* Finally, send the links and also the md file.
+
+### 🤖 AI
+Sent the final website link, repository link and this AI chat file.
+
+---
+
 ## Commit history
 1. Initial project structure, README and images from team videos
 2. Add shared styles, navbar/footer script and home page
@@ -249,3 +272,4 @@ Sent the website link, the repository link and this updated file.
 13. Rename profile photo and ignore .DS_Store files
 14. Update AI chat export
 15. Update to second-year student
+16. Update to second-year student on all pages
