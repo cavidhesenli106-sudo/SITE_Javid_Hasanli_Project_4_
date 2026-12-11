@@ -17,7 +17,7 @@ function buildHeader(){
   document.getElementById("menuBtn").onclick = () => document.getElementById("navLinks").classList.toggle("open");
   document.getElementById("themeBtn").onclick = () => {
     document.body.classList.toggle("light");
-    localStorage.setItem("theme", document.body.classList.contains("light") ? "light" : "dark");
+    try { localStorage.setItem("theme", document.body.classList.contains("light") ? "light" : "dark"); } catch (e) {}
   };
 }
 
@@ -39,5 +39,5 @@ function initLightbox(){
   box.onclick = () => box.classList.remove("open");
 }
 
-if(localStorage.getItem("theme")==="light") document.body.classList.add("light");
+try { if (localStorage.getItem("theme") === "light") document.body.classList.add("light"); } catch (e) {}
 buildHeader(); buildFooter(); initLightbox();
