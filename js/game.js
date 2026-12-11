@@ -1,7 +1,7 @@
 // Hoop Resume — a small basketball game. Each basket reveals one fact about Javid.
 const FACTS = [
   ["👋 Who", "Javid Hasanli, second-year student at ADA University in Baku."],
-  ["🎓 Education", "School of IT and Engineering, ADA University (2026 – present)."],
+  ["🎓 Education", "School of IT and Engineering, ADA University (2025 – present)."],
   ["🔧 Project 1", "Built NOT, AND, OR and XOR gates from transistors on a breadboard."],
   ["👩‍🏫 Project 2", "Co-ran an Hour of Code session: AI intro + the \"Bug Arena\" MakeCode game."],
   ["🤖 Project 3", "Programmed a LEGO EV3 robot to follow a black line with a color sensor."],
