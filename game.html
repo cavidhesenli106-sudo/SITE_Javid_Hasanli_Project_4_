@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Javid Hasanli | Hoop Resume</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header></header>
+  <main class="container">
+    <h1>Hoop <span class="hl">Resume</span> 🏀</h1>
+    <p class="lead">Drag back from the ball and release to shoot. Every basket you score unlocks a new card
+      about me. Score all of them to complete my resume!</p>
+    <div class="game-wrap">
+      <div>
+        <div class="hud"><span>Baskets: <b id="score">0</b> / <b id="total">0</b></span><span id="msg">Aim and shoot!</span><span>Shots: <b id="shots">0</b></span></div>
+        <canvas id="court" width="800" height="480"></canvas>
+        <p style="margin-top:10px"><button class="btn" id="resetBtn">Restart</button></p>
+      </div>
+      <aside class="log" id="log"><div class="card"><h3>🔒 Resume locked</h3><p>Score your first basket to unlock it.</p></div></aside>
+    </div>
+  </main>
+  <footer></footer>
+  <script src="js/main.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

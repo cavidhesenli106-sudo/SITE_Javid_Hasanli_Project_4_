@@ -41,16 +41,15 @@ footer .socials{display:flex;gap:16px;justify-content:center;margin-bottom:10px}
 footer svg{width:26px;height:26px;fill:var(--muted)}footer a:hover svg{fill:var(--accent)}
 /* game */
 .game-wrap{display:grid;grid-template-columns:1fr 300px;gap:20px}
-canvas{width:100%;background:#000;border-radius:14px;border:2px solid var(--accent);image-rendering:pixelated}
+canvas{width:100%;border-radius:14px;border:2px solid var(--accent);touch-action:none;cursor:grab}
 .hud{display:flex;justify-content:space-between;color:var(--muted);margin:8px 0;font-weight:600}
-.log .card{margin-bottom:12px;animation:pop .35s}
+.hud b{color:var(--accent)}
+.log{max-height:520px;overflow:auto}.log .card{margin-bottom:12px;animation:pop .35s;border-left:4px solid var(--accent)}
 @keyframes pop{from{transform:scale(.8);opacity:0}}
-.pad{display:none;grid-template-columns:repeat(3,56px);gap:6px;justify-content:center;margin-top:12px}
-.pad button{height:56px;font-size:1.4rem;border-radius:10px;border:1px solid var(--border);background:var(--card);color:var(--text)}
 @media(max-width:800px){
  .hero{grid-template-columns:1fr;text-align:center}.hero img{margin:auto;width:200px;height:200px}
  .menu-toggle{display:inline-flex}
  .nav-links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:16px;border-bottom:1px solid var(--border)}
  .nav-links.open{display:flex}
- .game-wrap{grid-template-columns:1fr}.pad{display:grid}
+ .game-wrap{grid-template-columns:1fr}
 }

@@ -8,14 +8,14 @@ Static personal website built with HTML, CSS and vanilla JavaScript, hosted on G
 | `index.html` | Home – photo and short intro |
 | `about.html` | Background, education, skills, activities |
 | `projects.html` | Project 1 (Logic gates), Project 2 (Hour of Code), Project 3 (EV3 Robotics), Project 4 (this site) |
-| `game.html` | **Bonus:** "Circuit Run" – an interactive gamified resume |
+| `game.html` | **Bonus:** "Hoop Resume" – a basketball game: every basket unlocks a fact about me |
 
 ## Structure
 ```
 ├── index.html, about.html, projects.html, game.html
 ├── css/style.css      shared styles
 ├── js/main.js         navbar, footer, theme toggle
-├── js/game.js         canvas game for the gamified resume
+├── js/game.js         basketball game for the gamified resume
 └── assets/img/        photos & screenshots taken from our team videos
 ```
 
